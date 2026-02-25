@@ -27,7 +27,7 @@ namespace Projeto_banco
                         //Transferir();
                         break;
                     case "4":
-                        //Sacar();
+                        Sacar();
                         break;  
                     case "5":
                         //Depositar();
@@ -44,6 +44,18 @@ namespace Projeto_banco
             
             Console.WriteLine("Obrigado por utilizar nossos serviços.");
             Console.ReadLine(); 
+        }
+
+        private static void Sacar()
+        {
+            Console.WriteLine("Digite o número da conta: ");
+            int indiceConta = int.Parse(Console.ReadLine());
+
+            Console.WriteLine("Digite o valor a ser sacado: ");
+            double valorDeposito = double.Parse(Console.ReadLine());
+
+            listaContas[indiceConta].Sacar(valorDeposito);
+            
         }
 
         private static void InserirConta()
