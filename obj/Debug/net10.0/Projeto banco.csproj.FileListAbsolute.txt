@@ -12,3 +12,4 @@ C:\Users\Lucas Vitor\OneDrive\Desktop\Projeto banco\obj\Debug\net10.0\refint\Pro
 C:\Users\Lucas Vitor\OneDrive\Desktop\Projeto banco\obj\Debug\net10.0\Projeto banco.pdb
 C:\Users\Lucas Vitor\OneDrive\Desktop\Projeto banco\obj\Debug\net10.0\Projeto banco.genruntimeconfig.cache
 C:\Users\Lucas Vitor\OneDrive\Desktop\Projeto banco\obj\Debug\net10.0\ref\Projeto banco.dll
+C:\Users\Lucas Vitor\OneDrive\Desktop\Projeto banco\obj\Debug\net10.0\Projeto banco.sourcelink.json
