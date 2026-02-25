@@ -18,19 +18,19 @@ namespace Projeto_banco
                 switch (opcaoUsuario)
                 {
                     case "1":
-                        //ListarContas();
+                        ListarContas();
                         break;
                     case "2":
                         InserirConta();
                         break;
                     case "3":
-                        //Transferir();
+                        Sacar();
                         break;
                     case "4":
-                        Sacar();
+                        Depositar();
                         break;  
                     case "5":
-                        //Depositar();
+                        Transferir();
                         break;
                     case "C":
                         Console.Clear();
@@ -46,6 +46,33 @@ namespace Projeto_banco
             Console.ReadLine(); 
         }
 
+        private static void Transferir()
+        {
+            Console.WriteLine("Digite o número da conta de origem:");
+            int indiceContaOrigem = int.Parse(Console.ReadLine());
+
+            Console.WriteLine("Digite o número da conta de destino: ");
+            int indiceContaDestino = int.Parse(Console.ReadLine());
+
+            Console.WriteLine("Digite o valor a ser transferido: ");
+            double valorTransferencia = double.Parse(Console.ReadLine());
+
+            listaContas[indiceContaOrigem].Transferir(valorTransferencia, listaContas[indiceContaDestino]);
+        }
+
+        private static void Depositar()
+        {
+            Console.WriteLine("Digite  o número da conta:");
+            int indiceConta = int.Parse(Console.ReadLine());
+
+            Console.WriteLine("Digite o valor do Depósito: ");
+            int valorSaque = int.Parse(Console.ReadLine());
+
+            listaContas[indiceConta].Depositar(valorSaque);
+
+            Console.WriteLine("Depósito realizado com sucesso!");
+        }
+
         private static void Sacar()
         {
             Console.WriteLine("Digite o número da conta: ");
@@ -53,6 +80,10 @@ namespace Projeto_banco
 
             Console.WriteLine("Digite o valor a ser sacado: ");
             double valorDeposito = double.Parse(Console.ReadLine());
+
+            Console.WriteLine("Saque realizado com sucesso!");
+
+            //Console.WriteLine("O saldo atual da conta de {0} é {1}", listaContas[indiceConta].Nome, listaContas[indiceConta].Saldo);
 
             listaContas[indiceConta].Sacar(valorDeposito);
             
